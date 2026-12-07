@@ -1,0 +1,207 @@
+import type { Content } from "./types";
+
+/**
+ * O'zbekcha (lotin) tarjimalar. Kalit — inglizcha matn.
+ * Yangi matn qo'shsangiz, admin paneldagi «UZ» maydonini to'ldiring — bu fayl faqat boshlang'ich qiymat uchun.
+ */
+export const UZ: Record<string, string> = {
+  // settings / hero
+  "Silk Road & mountain escapes, from Europe": "Buyuk Ipak yo'li va tog' sarguzashtlari — Yevropadan",
+  "Poland": "Polsha",
+  "10 days · 2 countries · 1 journey": "10 kun · 2 davlat · 1 sayohat",
+  "Two countries, one unforgettable journey": "Ikki davlat, bitta unutilmas sayohat",
+  "Discover Uzbekistan's ancient Silk Road cities and Kyrgyzstan's wild, open mountain landscapes — organised by people who know them from the inside.":
+    "O'zbekistonning qadimiy Ipak yo'li shaharlarini va Qirg'izistonning keng, tabiiy tog' manzaralarini kashf eting — ularni ichkaridan biladigan odamlar tashkil qiladi.",
+  "Explore the journey": "Sayohat bilan tanishing",
+  "Ask us anything": "Istalgan savolni bering",
+  "UZBEKISTAN · SAMARKAND": "O'ZBEKISTON · SAMARQAND",
+  "KYRGYZSTAN · ISSYK-KUL": "QIRG'IZISTON · ISSIQKO'L",
+  "UZBEKISTAN · BUKHARA": "O'ZBEKISTON · BUXORO",
+  "KYRGYZSTAN · SONG-KUL": "QIRG'IZISTON · SONGKO'L",
+  "UZBEKISTAN · KHIVA": "O'ZBEKISTON · XIVA",
+  "KYRGYZSTAN · ALA-ARCHA": "QIRG'IZISTON · ALA-ARCHA",
+  "Registan in Samarkand": "Samarqanddagi Registon",
+  "Issyk-Kul beneath the mountains": "Tog'lar etagidagi Issiqko'l",
+  "Kalyan Minaret in Bukhara": "Buxorodagi Kalon minorasi",
+  "Yurts beside Song-Kul": "Songko'l bo'yidagi o'tovlar",
+  "Kalta Minor at sunset in Khiva": "Xivada quyosh botishidagi Kalta Minor",
+  "Alpine river in Ala-Archa": "Ala-Archadagi tog' daryosi",
+  // facts
+  "days of journey": "kunlik sayohat",
+  "countries": "davlat",
+  "places to explore": "ko'rish uchun joy",
+  "departing from Europe": "Yevropadan uchish",
+  // posters
+  "Discover Central Asia": "Markaziy Osiyoni kashf eting",
+  "10-day journey": "10 kunlik sayohat",
+  "Uzbekistan & Kyrgyzstan": "O'zbekiston va Qirg'iziston",
+  "Explore the route": "Marshrut bilan tanishing",
+  // tour 1
+  "Central Asia: Silk Road & Mountains": "Markaziy Osiyo: Ipak yo'li va tog'lar",
+  "The complete 10-day journey": "To'liq 10 kunlik sayohat",
+  "Our flagship route: blue-domed Samarkand, Bukhara's brick lanes, Khiva's walled old town — then north to Bishkek, turquoise Issyk-Kul and a night in a yurt at Song-Kul.":
+    "Asosiy marshrutimiz: moviy gumbazli Samarqand, Buxoroning g'ishtin ko'chalari, Xivaning devor bilan o'ralgan eski shahri — so'ng shimolga, Bishkekka, zumrad Issiqko'lga va Songko'lda o'tovda tunashga.",
+  "Departures on request": "Chiqish sanalari so'rov bo'yicha",
+  "Easy–moderate": "Yengil–o'rtacha",
+  "Most popular": "Eng ommabop",
+  "Registan Square at dusk and after dark": "Kechqurun va qorong'ida Registon maydoni",
+  "Walk the old city of Bukhara and Khiva's Itchan Kala": "Buxoroning eski shahri va Xivadagi Ichan Qal'a bo'ylab sayr",
+  "Yurt night under the stars at Song-Kul": "Songko'lda yulduzlar ostida o'tovda tunash",
+  "Issyk-Kul and the Ala-Archa alpine valley": "Issiqko'l va Ala-Archa tog' vodiysi",
+  "Accommodation (hotels, guesthouses, yurt camp)": "Turar joy (mehmonxonalar, mehmon uylari, o'tov lageri)",
+  "Local transfers and domestic transport": "Mahalliy transferlar va ichki transport",
+  "Local guides for city and nature programme": "Shahar va tabiat dasturi uchun mahalliy gidlar",
+  "Breakfasts and selected meals": "Nonushtalar va tanlangan ovqatlar",
+  "Assistance from IBRASIA TRAVEL before and during the trip": "Sayohatdan oldin va davomida IBRASIA TRAVEL yordami",
+  "International flights from Europe (we help you choose)": "Yevropadan xalqaro aviareyslar (tanlashda yordam beramiz)",
+  "Travel insurance": "Sayohat sug'urtasi",
+  "Personal expenses and optional activities": "Shaxsiy xarajatlar va qo'shimcha mashg'ulotlar",
+  "Europe → Tashkent": "Yevropa → Toshkent",
+  "Fly from Europe to Tashkent. Arrival, transfer to the hotel and a first evening stroll.": "Yevropadan Toshkentga parvoz. Yetib kelish, mehmonxonaga transfer va birinchi kechki sayr.",
+  "Tashkent & Hazrati Imam": "Toshkent va Hazrati Imom",
+  "Blue domes above a quiet ensemble of mosques and madrasas, tilework, nearby stalls and the historic side of the capital.": "Masjid va madrasalarning sokin majmuasi ustidagi moviy gumbazlar, koshinkorlik, yaqin atrofdagi rastalar va poytaxtning tarixiy qismi.",
+  "To Samarkand — the Registan": "Samarqandga — Registon",
+  "Travel to Samarkand and see three madrasas framing the Registan, glowing at dusk. Return after dark for the illuminated arches.": "Samarqandga yo'l olamiz va Registonni o'rab turgan uch madrasani ko'ramiz — shom chog'ida ular nurga to'ladi. Kechqurun yoritilgan peshtoqlarni ko'rish uchun yana qaytamiz.",
+  "Samarkand at leisure": "Samarqand — shoshilmasdan",
+  "Turquoise mosaics, mausoleums and bazaar life. Free time for tea houses and local markets.": "Zumrad mozaikalar, maqbaralar va bozor hayoti. Choyxonalar va mahalliy bozorlar uchun bo'sh vaqt.",
+  "Bukhara — city of a thousand stories": "Buxoro — ming bir hikoya shahri",
+  "Brick lanes lead to the Kalyan Minaret. Shaded courtyards, trading domes, caravanserais and tea houses.": "G'ishtin ko'chalar Kalon minorasiga olib boradi. Soyali hovlilar, savdo gumbazlari, karvonsaroylar va choyxonalar.",
+  "Khiva — inside the old walls": "Xiva — qadimiy devorlar ichida",
+  "Enter Itchan Kala through its gates: minarets, carved wooden columns and Kalta Minor glowing at sunset.": "Ichan Qal'aga darvozalar orqali kiramiz: minoralar, o'ymakor yog'och ustunlar va quyosh botishida yaltirab turgan Kalta Minor.",
+  "Khiva → Bishkek": "Xiva → Bishkek",
+  "Fly on to Kyrgyzstan. Evening in Bishkek: green avenues and cafés.": "Qirg'izistonga parvoz. Bishkekda kechqurun: yam-yashil xiyobonlar va kafelar.",
+  "Bishkek & Ala-Archa": "Bishkek va Ala-Archa",
+  "Ala-Too Square with the Tien Shan behind it, then glacial rivers and alpine trails in Ala-Archa National Park.": "Orqasida Tyan-Shan ko'rinib turgan Ala-Too maydoni, so'ng Ala-Archa milliy bog'ida muzlik daryolari va tog' yo'llari.",
+  "Issyk-Kul → Song-Kul": "Issiqko'l → Songko'l",
+  "Bright water beneath the Tien Shan, then up to the high pastures of Song-Kul for a yurt night under a sky full of stars.": "Tyan-Shan etagidagi tiniq suv, so'ng Songko'lning baland yaylovlariga ko'tarilib, yulduzlarga to'la osmon ostida o'tovda tunaymiz.",
+  "Return to Bishkek → Europe": "Bishkekka qaytish → Yevropa",
+  "Scenic drive back, farewell dinner and departure flight home.": "Go'zal manzaralar bo'ylab qaytish, xayrlashuv kechki ovqati va uyga parvoz.",
+  // tour 2
+  "Uzbekistan: The Silk Road Classic": "O'zbekiston: klassik Ipak yo'li",
+  "Samarkand · Bukhara · Khiva · Tashkent": "Samarqand · Buxoro · Xiva · Toshkent",
+  "Turquoise domes, caravanserais and tea houses: Uzbekistan's four legendary cities in one relaxed itinerary.": "Zumrad gumbazlar, karvonsaroylar va choyxonalar: O'zbekistonning to'rtta afsonaviy shahri bitta sokin dasturda.",
+  "Easy": "Yengil",
+  "Registan at blue hour": "Moviy soatdagi Registon",
+  "Kalyan Minaret and Bukhara's trading domes": "Kalon minorasi va Buxoroning savdo gumbazlari",
+  "Itchan Kala, Khiva's preserved desert town": "Ichan Qal'a — Xivaning saqlanib qolgan cho'l shahri",
+  "Accommodation and local transport": "Turar joy va mahalliy transport",
+  "Local guides": "Mahalliy gidlar",
+  "Breakfasts": "Nonushtalar",
+  "International flights": "Xalqaro aviareyslar",
+  "Arrival in Tashkent": "Toshkentga yetib kelish",
+  "Hazrati Imam ensemble and the old city.": "Hazrati Imom majmuasi va eski shahar.",
+  "Samarkand": "Samarqand",
+  "The Registan and its blue-hour glow.": "Registon va uning moviy soatdagi nuri.",
+  "Samarkand — mausoleums & bazaar": "Samarqand — maqbaralar va bozor",
+  "Mosaics, mausoleums, local markets.": "Mozaikalar, maqbaralar, mahalliy bozorlar.",
+  "Bukhara": "Buxoro",
+  "Kalyan Minaret, courtyards and caravanserais.": "Kalon minorasi, hovlilar va karvonsaroylar.",
+  "Bukhara at leisure": "Buxoro — shoshilmasdan",
+  "Tea houses and crafts.": "Choyxonalar va hunarmandchilik.",
+  "Khiva": "Xiva",
+  "Walk Itchan Kala, sunset at Kalta Minor.": "Ichan Qal'a bo'ylab sayr, Kalta Minorda quyosh botishi.",
+  "Departure": "Jo'nab ketish",
+  "Transfer and flight home.": "Transfer va uyga parvoz.",
+  // tour 3
+  "Kyrgyzstan: Mountains & Yurts": "Qirg'iziston: tog'lar va o'tovlar",
+  "Bishkek · Issyk-Kul · Song-Kul · Ala-Archa": "Bishkek · Issiqko'l · Songko'l · Ala-Archa",
+  "Wild, open landscapes: alpine rivers, a turquoise lake beneath the Tien Shan and nights in a yurt camp.": "Keng, tabiiy manzaralar: tog' daryolari, Tyan-Shan etagidagi zumrad ko'l va o'tov lagerida tunash.",
+  "Summer departures on request": "Yozgi chiqish sanalari so'rov bo'yicha",
+  "Moderate": "O'rtacha",
+  "Hiking in Ala-Archa National Park": "Ala-Archa milliy bog'ida yurish",
+  "Red rock formations at Skazka Canyon": "Skazka kanyonidagi qizil qoyalar",
+  "Yurt night at Song-Kul": "Songko'lda o'tovda tunash",
+  "Accommodation incl. yurt camp": "Turar joy, jumladan o'tov lageri",
+  "4x4 / minibus transport": "4x4 / miniavtobus transporti",
+  "Local guide": "Mahalliy gid",
+  "Arrival in Bishkek": "Bishkekka yetib kelish",
+  "Ala-Too Square, cafés and mountain views.": "Ala-Too maydoni, kafelar va tog' manzaralari.",
+  "Ala-Archa": "Ala-Archa",
+  "Glacial rivers and high alpine trails.": "Muzlik daryolari va baland tog' yo'llari.",
+  "To Issyk-Kul": "Issiqko'lga",
+  "Bright water beneath the Tien Shan.": "Tyan-Shan etagidagi tiniq suv.",
+  "Skazka Canyon": "Skazka kanyoni",
+  "Red sandstone formations.": "Qizil qumtosh qoyalar.",
+  "Up to Song-Kul": "Songko'lga ko'tarilish",
+  "High pastures and a yurt night.": "Baland yaylovlar va o'tovda tunash.",
+  "Song-Kul — stars & horses": "Songko'l — yulduzlar va otlar",
+  "Free day, optional horse ride.": "Bo'sh kun, xohlasangiz — otda sayr.",
+  "Back to Bishkek": "Bishkekka qaytish",
+  "Scenic drive and departure.": "Go'zal yo'l va jo'nab ketish.",
+  // places
+  "The Registan": "Registon",
+  "Three madrasas frame a square of turquoise mosaics. Best seen at dusk, when the facades begin to glow.": "Uch madrasa zumrad mozaikali maydonni o'rab turadi. Eng yaxshisi shom chog'ida ko'rish — peshtoqlar nur sochadi.",
+  "City of a thousand stories": "Ming bir hikoya shahri",
+  "Brick lanes lead to the Kalyan Minaret. Shaded courtyards, trading domes, caravanserais and tea houses reward a slow walk.": "G'ishtin ko'chalar Kalon minorasiga olib boradi. Soyali hovlilar, savdo gumbazlari, karvonsaroylar va choyxonalar sekin sayrning mukofotidir.",
+  "Tashkent": "Toshkent",
+  "Hazrati Imam": "Hazrati Imom",
+  "Blue domes above a quiet ensemble of mosques and madrasas — the historic side of the capital.": "Masjid va madrasalarning sokin majmuasi ustidagi moviy gumbazlar — poytaxtning tarixiy qismi.",
+  "Inside the old walls": "Qadimiy devorlar ichida",
+  "Step through the gates of Itchan Kala into a preserved desert town of minarets, carved wooden columns and sandy lanes.": "Ichan Qal'a darvozalaridan o'ting — minoralar, o'ymakor yog'och ustunlar va qumli ko'chalarga ega saqlanib qolgan cho'l shahri sizni kutadi.",
+  "Blue-hour magic": "Moviy soat sehri",
+  "After sunset the Registan shifts from blue to indigo; illuminated arches and a calmer mood.": "Quyosh botgach Registon moviydan indigoga o'tadi; yoritilgan peshtoqlar va sokinroq kayfiyat.",
+  "Bishkek": "Bishkek",
+  "Green avenues & mountain views": "Yam-yashil xiyobonlar va tog' manzaralari",
+  "A relaxed capital of leafy avenues and cafés with the Tien Shan on the horizon.": "Daraxtli xiyobonlar va kafelarga boy, ufqda Tyan-Shan ko'rinib turadigan sokin poytaxt.",
+  "Issyk-Kul": "Issiqko'l",
+  "Bright water beneath the Tien Shan": "Tyan-Shan etagidagi tiniq suv",
+  "One of the world's largest alpine lakes, ringed by snow-capped peaks.": "Dunyodagi eng katta tog' ko'llaridan biri, qorli cho'qqilar bilan o'ralgan.",
+  "Song-Kul": "Songko'l",
+  "Yurt nights under a sky of stars": "Yulduzli osmon ostida o'tovda tunash",
+  "High pastures, grazing horses and a yurt camp far from any city lights.": "Baland yaylovlar, o'tlayotgan otlar va shahar chiroqlaridan uzoqdagi o'tov lageri.",
+  "Glacial rivers & alpine trails": "Muzlik daryolari va tog' yo'llari",
+  "A national park an hour from Bishkek with glaciers, waterfalls and well-marked trails.": "Bishkekdan bir soatlik masofadagi milliy bog' — muzliklar, sharsharalar va yaxshi belgilangan yo'llar.",
+  "The Fairy-Tale Canyon": "Ertak kanyoni",
+  "Red sandstone ridges on the southern shore of Issyk-Kul.": "Issiqko'lning janubiy qirg'og'idagi qizil qumtosh tizmalari.",
+  // gallery
+  "Registan, Samarkand": "Registon, Samarqand",
+  "Issyk-Kul Lake": "Issiqko'l",
+  "Kalyan Minaret, Bukhara": "Kalon minorasi, Buxoro",
+  "Yurts at Song-Kul": "Songko'ldagi o'tovlar",
+  "Kalta Minor, Khiva": "Kalta Minor, Xiva",
+  "Alpine river, Ala-Archa": "Tog' daryosi, Ala-Archa",
+  "Hazrati Imam, Tashkent": "Hazrati Imom, Toshkent",
+  "Bishkek and the Tien Shan": "Bishkek va Tyan-Shan",
+  // videos
+  "Samarkand — the Registan after dark": "Samarqand — qorong'idan keyingi Registon",
+  "Song-Kul — a night in a yurt": "Songko'l — o'tovdagi tun",
+  // why
+  "Everything in one place": "Hammasi bir joyda",
+  "Route, stays, transport and guides — planned as a single, clear journey.": "Marshrut, turar joy, transport va gidlar — bitta aniq sayohat sifatida rejalashtirilgan.",
+  "Local knowledge": "Mahalliy bilim",
+  "People on the ground in both countries, speaking your language.": "Ikkala davlatda ham joyida, sizning tilingizda gaplashadigan odamlar.",
+  "Small groups": "Kichik guruhlar",
+  "More space, more stories, less rush at every stop.": "Har bir to'xtashda ko'proq erkinlik, ko'proq hikoya, kamroq shoshilinchlik.",
+  "Personal support": "Shaxsiy qo'llab-quvvatlash",
+  "Talk to us before, during and after the trip — in Polish or English.": "Sayohatdan oldin, davomida va keyin biz bilan bog'laning — polyak yoki ingliz tilida.",
+  // faq
+  "When is the best time to travel?": "Qachon sayohat qilgan yaxshi?",
+  "Spring (April–June) and autumn (September–October) are ideal for Uzbekistan's cities. Song-Kul and the high mountains are best from June to September.": "O'zbekiston shaharlari uchun bahor (aprel–iyun) va kuz (sentabr–oktabr) ideal. Songko'l va baland tog'lar iyundan sentabrgacha eng yaxshi.",
+  "Do I need a visa?": "Viza kerakmi?",
+  "Rules change and depend on your passport. We check the current requirements for you before booking and guide you through anything needed.": "Qoidalar o'zgarib turadi va pasportingizga bog'liq. Bron qilishdan oldin amaldagi talablarni siz uchun tekshiramiz va kerakli barcha jarayonda yordam beramiz.",
+  "How do I get there from Europe?": "Yevropadan qanday borish mumkin?",
+  "We help you choose flights to Tashkent (and home from Bishkek). The programme starts on arrival.": "Toshkentga (va Bishkekdan uyga) reyslarni tanlashda yordam beramiz. Dastur yetib kelganingizdan boshlanadi.",
+  "Is the journey suitable for beginners?": "Sayohat yangi boshlovchilar uchun mosmi?",
+  "Yes. City days are relaxed; mountain days have easy options. Tell us your fitness level and we'll adapt.": "Ha. Shahar kunlari sokin; tog' kunlarida yengil variantlar bor. Jismoniy tayyorgarligingizni ayting — dasturni moslaymiz.",
+  "Can you make a private trip?": "Yakka tartibdagi sayohat uyushtira olasizlarmi?",
+  "Absolutely — for couples, families or friends, with your own dates and pace.": "Albatta — juftliklar, oilalar yoki do'stlar uchun, o'zingizning sanalaringiz va sur'atingizda.",
+};
+
+const isL = (o: unknown): o is { en: string; pl: string; uz?: string } =>
+  !!o && typeof o === "object" && typeof (o as { en?: unknown }).en === "string" && typeof (o as { pl?: unknown }).pl === "string";
+
+/** Kontentdagi har bir ikki tilli matnga (uz bo'sh bo'lsa) o'zbekcha tarjimani qo'shadi. */
+export function withUz<T>(x: T): T {
+  const walk = (o: unknown): unknown => {
+    if (Array.isArray(o)) return o.map(walk);
+    if (isL(o)) return { ...o, uz: o.uz || UZ[o.en] || "" };
+    if (o && typeof o === "object") {
+      const out: Record<string, unknown> = {};
+      for (const [k, v] of Object.entries(o)) out[k] = walk(v);
+      return out;
+    }
+    return o;
+  };
+  return walk(x) as T;
+}
+export type { Content };

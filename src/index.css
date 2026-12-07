@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --page: 247 240 227;      /* sand */
+  --surface: 255 255 255;
+  --fg: 10 22 36;           /* ink */
+  --chip: 10 22 36;
+  color-scheme: light;
+}
+.dark {
+  --page: 11 21 33;
+  --surface: 18 33 50;
+  --fg: 238 232 220;
+  --chip: 31 58 87;
+  color-scheme: dark;
+}
+html { scroll-behavior: smooth; }
+body { @apply bg-page text-fg font-sans antialiased transition-colors duration-300; }
+::selection { background: #e0a83c; color: #0a1624; }
+
+.pattern-zellige {
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(224,168,60,.12) 0 2px, transparent 3px),
+    radial-gradient(circle at 75% 75%, rgba(23,179,168,.12) 0 2px, transparent 3px);
+  background-size: 36px 36px;
+}
+.glass { background: rgba(10,22,36,.45); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+@layer components {
+.field { @apply w-full rounded-xl border border-fg/15 bg-surface text-fg placeholder:text-fg/40 px-4 py-3 text-sm outline-none transition focus:border-turq focus:ring-4 focus:ring-turq/15; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition active:scale-[.97]; }
+.btn-gold { @apply btn bg-gold text-ink hover:bg-[#f0b84a] shadow-lg shadow-gold/25; }
+.btn-ghost { @apply btn border border-white/40 text-white hover:bg-white/10; }
+.btn-dark { @apply btn bg-chip text-white hover:bg-lapis; }
+}
